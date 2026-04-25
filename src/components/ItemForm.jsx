@@ -6,8 +6,8 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
       name: "",
       category: "",
       price: "",
-      discountPercentage: "",
       description: "",
+      discountPercentage: "",
       imageUrl: "",
     }
   );
@@ -45,12 +45,13 @@ function ItemForm({ initialValues, onSubmit, submitText }) {
         required
       />
 
-      <label>Discount Percentage (%)</label>
+      <label>Discount percentage</label>
       <input
         type="number"
         name="discountPercentage"
-        value={formData.discountPercentage || ""}
+        value={formData.discountPercentage}
         onChange={handleChange}
+        required
         min="0"
         max="100"
       />
